@@ -10,7 +10,7 @@ def anchor(g): return re.sub(r'[^a-z0-9 -]','',g.lower()).replace(' ','-')
 def line(a):
     s=f"- [{a['name']}]({a['url']}) - {a['desc']} `{' · '.join(a['platforms'])}`"
     return s+(f" _({a['note']})_" if a['note'] else '')
-key=lambda a:a['name'].lower()
+key=lambda a:(-(a.get('stars') or 0),a['name'].lower())  # most stars first; no count = last
 total=len(d); cnt=collections.Counter(a['cat'] for a in d)
 r=open('README.md',encoding='utf-8').read()
 s=r.index('## Contents'); e=r.index('## Contributing')

@@ -148,7 +148,7 @@ function render(){
   count.textContent=`${list.length} of ${APPS.length} apps`;
   if(!list.length){main.innerHTML='<p class="empty">No apps match. Try a broader search.</p>';return}
   main.innerHTML=ORDER.filter(c=>list.some(a=>a.cat===c)).map(c=>{
-    const items=list.filter(a=>a.cat===c).sort((x,y)=>x.name.localeCompare(y.name));
+    const items=list.filter(a=>a.cat===c).sort((x,y)=>(y.stars||0)-(x.stars||0)||x.name.localeCompare(y.name));
     if(c==='Tools & Utilities'){
       return `<section><h2>${esc(c)}</h2>`+SUBS.filter(s=>items.some(a=>a.sub===s)).map(s=>{
         const it=items.filter(a=>a.sub===s);
