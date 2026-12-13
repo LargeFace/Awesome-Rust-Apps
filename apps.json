@@ -4943,6 +4943,7 @@
    "Linux"
   ],
   "note": "",
+  "img": "https://rust-lang.org/logos/rust-logo-blk.svg",
   "stars": 7172
  },
  {
@@ -4957,6 +4958,7 @@
    "Linux"
   ],
   "note": "",
+  "img": "https://github.com/Feel-ix-343/markdown-oxide/assets/88951499/d83b2a6a-7b04-4cd4-92a2-ce78eccb4c3a",
   "stars": 2356
  },
  {
@@ -6537,6 +6539,7 @@
   ],
   "note": "",
   "sub": "Security & Encryption",
+  "img": "https://raw.githubusercontent.com/ssh-vault/ssh-vault.github.io/master/img/ssh-vault.png",
   "stars": 512
  },
  {
