@@ -1564,15 +1564,14 @@
   "name": "Knovum",
   "url": "https://github.com/madebyzan/knovum",
   "repo": "madebyzan/knovum",
-  "desc": "A local-first AI knowledge workspace — connect what you know, create what's next.",
+  "desc": "Local knowledge base that transcribes recordings, OCRs scans and answers questions with citations to the source page, paragraph or timestamp.",
   "cat": "Notes & Writing",
   "platforms": [
    "Windows",
-   "macOS",
-   "Linux"
+   "macOS"
   ],
   "note": "",
-  "img": "https://raw.githubusercontent.com/madebyzan/knovum/main/static/readme/screenshot.png",
+  "img": "https://raw.githubusercontent.com/madebyzan/knovum/main/static/showcase.png",
   "stars": 214
  },
  {
