@@ -8476,5 +8476,18 @@
   "note": "",
   "img": "https://raw.githubusercontent.com/sopaco/cowork-forge/main/assets/clarify_snapshot_gui.jpg",
   "stars": 110
+ },
+ {
+  "name": "Wisp",
+  "url": "https://github.com/SumirSeth/wisp",
+  "repo": "SumirSeth/wisp",
+  "desc": "Dock and keyboard launcher that replaces the Windows taskbar, built as a single small native exe.",
+  "cat": "Tools & Utilities",
+  "sub": "Launchers, Docks & Clipboard",
+  "platforms": [
+   "Windows"
+  ],
+  "note": "",
+  "img": "https://raw.githubusercontent.com/SumirSeth/wisp/main/assets/screenshot-launcher.png"
  }
 ]
