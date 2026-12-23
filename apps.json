@@ -423,7 +423,7 @@
   "note": "",
   "sub": "Network & Proxy",
   "img": "https://raw.githubusercontent.com/clash-verge-rev/clash-verge-rev/dev/docs/preview_light.png",
-  "stars": 166866
+  "stars": 166867
  },
  {
   "name": "Crossbow",
@@ -693,7 +693,7 @@
   "note": "",
   "sub": "Code Editors & IDEs",
   "img": "https://raw.githubusercontent.com/l0ng-ai/openidea/main/.github/assets/hualong.png",
-  "stars": 16537
+  "stars": 16540
  },
  {
   "name": "OpenLogi",
@@ -964,7 +964,7 @@
   "note": "",
   "sub": "System Monitors & Disk Tools",
   "img": "https://assets.mangodisk.app/images/screenshots/en/light-01-deep-cleanup.jpg?ver=2.1.1",
-  "stars": 7519
+  "stars": 7520
  },
  {
   "name": "Panoply",
@@ -1089,7 +1089,7 @@
   "note": "",
   "sub": "API & Traffic Debugging",
   "img": "https://raw.githubusercontent.com/mountain-loop/yaak/main/crates-tauri/yaak-app-client/icons/icon.png",
-  "stars": 19677
+  "stars": 19678
  },
  {
   "name": "Oryxis",
@@ -1273,7 +1273,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/fballiano/drivecraft/main/docs/demo.webp",
-  "stars": 504
+  "stars": 505
  },
  {
   "name": "Skykeep",
@@ -2085,7 +2085,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/getopenscreen/openscreen/main/public/openscreen.png",
-  "stars": 9886
+  "stars": 9887
  },
  {
   "name": "Sayglyph",
@@ -2204,7 +2204,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/debpalash/VoiceStudio/main/docs/media/electron/voice-cloning.webp",
-  "stars": 134343
+  "stars": 134345
  },
  {
   "name": "Digisensus Recorder",
@@ -2800,7 +2800,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 163344
+  "stars": 163346
  },
  {
   "name": "AI Agent Launcher",
@@ -2919,7 +2919,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 97440
+  "stars": 97441
  },
  {
   "name": "Alacritty",
@@ -3124,7 +3124,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 71295,
+  "stars": 71296,
   "img": "https://burntsushi.net/stuff/ripgrep1.png"
  },
  {
@@ -3274,7 +3274,7 @@
    "Windows"
   ],
   "note": "",
-  "stars": 33434,
+  "stars": 33439,
   "img": "https://raw.githubusercontent.com/Ray-lea/Argus/main/resources/logo.svg"
  },
  {
@@ -3319,7 +3319,7 @@
    "Windows"
   ],
   "note": "",
-  "stars": 24494,
+  "stars": 24499,
   "img": "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero.webp"
  },
  {
@@ -3381,7 +3381,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 93662,
+  "stars": 93663,
   "img": "https://github.com/astral-sh/uv/assets/1309177/629e59c0-9c6e-4013-9ad4-adb2bcf5080d"
  },
  {
@@ -3461,7 +3461,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 33142,
+  "stars": 33143,
   "img": "https://user-images.githubusercontent.com/52205/147996902-9829bd3f-cd33-466e-833e-49a6f3ebd623.png"
  },
  {
@@ -3492,7 +3492,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 8520,
+  "stars": 8521,
   "img": "https://raw.githubusercontent.com/thewh1teagle/vibe/main/design/app-preview-light.png"
  },
  {
@@ -3752,7 +3752,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 11640,
+  "stars": 11641,
   "img": "https://raw.githubusercontent.com/CyberTimon/RapidRAW/assets/.github/assets/editor.jpg"
  },
  {
@@ -3767,7 +3767,7 @@
    "macOS"
   ],
   "note": "",
-  "stars": 19275,
+  "stars": 19277,
   "img": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png"
  },
  {
@@ -4285,7 +4285,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/rtk-ai/rtk/develop/.github/assets/demo.gif",
-  "stars": 90844
+  "stars": 90845
  },
  {
   "name": "goose",
@@ -4808,7 +4808,7 @@
   ],
   "note": "",
   "img": "https://raw.githubusercontent.com/meta/buck2/main/docs/users/build_observability/superconsole.gif",
-  "stars": 4573
+  "stars": 4574
  },
  {
   "name": "release-plz",
@@ -5548,7 +5548,7 @@
    "Linux"
   ],
   "note": "",
-  "stars": 730
+  "stars": 731
  },
  {
   "name": "brush",
@@ -6072,7 +6072,7 @@
   "note": "",
   "sub": "Code Editors & IDEs",
   "img": "https://raw.githubusercontent.com/sinelaw/fresh/master/docs/fresh-demo2.gif",
-  "stars": 9830
+  "stars": 9829
  },
  {
   "name": "Ox",
