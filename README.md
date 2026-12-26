@@ -63,14 +63,14 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [Zellij](https://github.com/zellij-org/zellij) - A terminal workspace and multiplexer with layouts, panes, tabs and a plugin system. `Windows · macOS · Linux`
 - [Atuin](https://github.com/atuinsh/atuin) - A shell history replacement that stores history in a searchable database with optional encrypted sync. `Windows · macOS · Linux`
 - [WezTerm](https://github.com/wezterm/wezterm) - A GPU-accelerated terminal emulator and multiplexer configured with Lua. `Windows · macOS · Linux`
-- [McFly](https://github.com/cantino/mcfly) - Replaces shell history search with a smarter, context-aware search. `Windows · macOS · Linux`
 - [Rio](https://github.com/raphamorim/rio) - A GPU-accelerated terminal emulator built on WebGPU. `Windows · macOS · Linux`
+- [McFly](https://github.com/cantino/mcfly) - Replaces shell history search with a smarter, context-aware search. `Windows · macOS · Linux`
 - [tealdeer](https://github.com/tealdeer-rs/tealdeer) - Fast tldr client that shows simplified community-maintained command-line help pages. `Windows · macOS · Linux`
 - [Pebrel](https://github.com/Kuddev/pebrel) - A GPU-accelerated terminal with SSH workspaces and first-class AI CLI workflows. `Windows · macOS · Linux`
 - [psmux](https://github.com/psmux/psmux) - A native Windows terminal multiplexer compatible with tmux commands, written in Rust. `Windows`
 - [brush](https://github.com/reubeno/brush) - A bash- and POSIX-compatible shell. `Windows · macOS · Linux`
-- [Sheprd](https://github.com/sheprd-labs/sheprd) - A native client for viewing terminal sessions, workspaces, and agent activity. `Windows · macOS · Linux`
 - [OxideTerm](https://github.com/AnalyseDeCircuit/oxideterm) - Native terminal and remote-access client supporting SSH, Mosh, SFTP, Docker, Serial, Telnet, RDP/VNC/SPICE and tunnels, with a built-in IDE and AI/MCP integration. `Windows · macOS · Linux`
+- [Sheprd](https://github.com/sheprd-labs/sheprd) - A native client for viewing terminal sessions, workspaces, and agent activity. `Windows · macOS · Linux`
 - [tty7](https://github.com/l0ng-ai/tty7) - A terminal workbench with persistent sessions, SSH, and coding agent support. `Windows · macOS · Linux`
 - [OmnySSH](https://github.com/timhartmann7/omnyssh) - An SSH client and server manager with GUI and TUI, tabbed terminals, SFTP and live metrics. `Windows · macOS · Linux`
 - [IntelliShell](https://github.com/lasantosr/intelli-shell) - Bookmarks, searches and fills in command templates in your shell. `Windows · macOS · Linux`
@@ -129,8 +129,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 
 ### System Monitors & Disk Tools
 
-- [Czkawka / Krokiet](https://github.com/qarmin/czkawka) - A tool that finds duplicate files, empty folders, similar images and other redundant files, with GUI and CLI front ends. `Windows · macOS · Linux`
 - [Argus](https://github.com/Ray-lea/Argus) - A task manager for Windows built with Rust and GPUI. `Windows`
+- [Czkawka / Krokiet](https://github.com/qarmin/czkawka) - A tool that finds duplicate files, empty folders, similar images and other redundant files, with GUI and CLI front ends. `Windows · macOS · Linux`
 - [bottom](https://github.com/ClementTsang/bottom) - A terminal-based process and system resource monitor with graphs. `Windows · macOS · Linux`
 - [dust](https://github.com/bootandy/dust) - Disk usage tool, a more intuitive du with a directory tree and bar chart. `Windows · macOS · Linux`
 - [bandwhich](https://github.com/imsnif/bandwhich) - Shows current network bandwidth use by process, connection and remote host. `Windows · macOS · Linux` _(Requires Npcap)_
@@ -149,8 +149,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [diskwatch](https://github.com/matthart1983/diskwatch) - Read-only disk diagnostics in the terminal: activity, capacity, health and busy files. `Windows · macOS · Linux`
 - [ddh](https://github.com/darakian/ddh) - A fast duplicate file finder. `Windows · macOS · Linux`
 - [Rscoop](https://github.com/AmarBego/Rscoop) - Graphical front end for the Scoop package manager on Windows. `Windows`
-- [FlashTester](https://github.com/Dissimilis/FlashTester) - Tests USB drives, SD cards, and disks for fake capacity, data loss, and speed. `Windows · Linux`
 - [SpaceKnife](https://github.com/DuskXi/SpaceKnife) - A disk usage analyzer with live treemap and flame graph views. `Windows · macOS · Linux`
+- [FlashTester](https://github.com/Dissimilis/FlashTester) - Tests USB drives, SD cards, and disks for fake capacity, data loss, and speed. `Windows · Linux`
 - [Orbit](https://github.com/ziuus/orbit-tui) - A keyboard-driven terminal dashboard for CPU, memory, disk, network and processes. `Windows · macOS · Linux`
 - [TMOP](https://github.com/tekikaito/tmop) - A cross-platform task manager and hardware performance monitor for Windows, Linux, and macOS. `Windows · macOS · Linux`
 - [proc](https://github.com/yazeed/proc-cli) - Finds and manages processes by port, PID, name or path. `Windows · macOS · Linux`
@@ -165,8 +165,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 
 - [OmniGet](https://github.com/tonhowtf/omniget) - Downloader for YouTube, music and online courses with a local MCP server. `Windows · macOS · Linux`
 - [Open Video Downloader](https://github.com/jely2002/youtube-dl-gui) - Cross-platform GUI for youtube-dl built with Tauri and Vue. `Windows · macOS · Linux`
-- [FluxDown](https://github.com/zerx-lab/FluxDown) - Multi-protocol downloader for HTTP, BitTorrent, ED2K, and streaming. `Windows · macOS · Linux`
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - A cross-platform download manager for Windows, macOS, and Linux. `Windows · macOS · Linux`
+- [FluxDown](https://github.com/zerx-lab/FluxDown) - Multi-protocol downloader for HTTP, BitTorrent, ED2K, and streaming. `Windows · macOS · Linux`
 - [hydra](https://github.com/ja7ad/hydra) - A multi-source file download engine with resume and retries. `Windows · macOS · Linux`
 - [Giga Grabber](https://github.com/chanderlud/giga-grabber) - A fast and stable downloader for MEGA links. `Windows · macOS · Linux`
 - [ipatool-rs](https://github.com/Kosthi/ipatool-rs) - A TUI and CLI for searching and downloading iOS App Store IPA files. `Windows · macOS · Linux` _(Requires an Apple ID)_
@@ -228,7 +228,7 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [Donut Browser](https://github.com/donutbrowser/donutbrowser) - A cross-platform browser for managing isolated profiles and accounts. `Windows · macOS · Linux`
 - [servo-fetch](https://github.com/konippi/servo-fetch) - A self-contained browser engine that renders pages and extracts them as Markdown, JSON or screenshots. `Windows · macOS · Linux`
 - [Tarn](https://github.com/Quavon-dev/tarn-browser) - A privacy-first, keyboard-driven browser with profiles, tab management, themes, and AI assistance. `Windows · macOS · Linux`
-- [LinkUnbound](https://github.com/rgdevment/LinkUnbound) - A browser picker that routes links by site, app, or browser profile. `Windows · macOS · Linux`
+- [LinkUnbound](https://github.com/rgment-dev/Tabear) - A browser picker that routes links by site, app, or browser profile. `Windows · macOS · Linux`
 - [MDowser](https://github.com/MDowser/MDowser) - A fast, lightweight, cross-platform browser for Markdown sites over HTTPS and local files, rendered natively without a webview or JavaScript execution. `Windows · macOS · Linux`
 
 ### Launchers, Docks & Clipboard
@@ -239,8 +239,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [Look](https://github.com/kunkka19xx/look) - Keyboard-first desktop launcher with offline search. `Windows · macOS · Linux`
 - [Asyar](https://github.com/Xoshbin/asyar) - Extensible keyboard-driven application launcher with a plugin system, similar to Raycast and Alfred. `Windows · macOS · Linux`
 - [RustCast](https://github.com/MystikoLab/rustcast) - Fast launcher for apps, tools, and workflows. `Windows · macOS`
-- [Wisp](https://github.com/SumirSeth/wisp) - Dock and keyboard launcher that replaces the Windows taskbar, built as a single small native exe. `Windows`
 - [Beetroot](https://github.com/mnardit/beetroot-releases) - A clipboard manager with AI transforms, OCR and fuzzy search. `Windows`
+- [Wisp](https://github.com/SumirSeth/wisp) - Dock and keyboard launcher that replaces the Windows taskbar, built as a single small native exe. `Windows`
 - [Magpie](https://github.com/newdee/magpie) - A Spotlight-style launcher that searches GitHub stars, local files, images and bookmarks. `Windows · macOS · Linux`
 - [smabar](https://github.com/PleasePrompto/smabar) - A screen-edge app dock for apps, files, and websites, extendable with plugins. `Windows · macOS · Linux`
 - [Dashledge](https://github.com/dgruhin-hrizn/dashledge) - Touch dashboard with live widgets for the CORSAIR XENEON EDGE screen. `Windows · macOS · Linux`
@@ -271,8 +271,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [fd](https://github.com/sharkdp/fd) - A fast and user-friendly alternative to the find command. `Windows · macOS · Linux`
 - [Yazi](https://github.com/sxyazi/yazi) - A terminal file manager based on async I/O with image preview and plugin support. `Windows · macOS · Linux`
 - [Spacedrive](https://github.com/spacedriveapp/spacedrive) - A file explorer built on a virtual distributed filesystem that indexes and manages files across devices and locations. `Windows · macOS · Linux`
-- [uutils coreutils](https://github.com/uutils/coreutils) - Cross-platform Rust rewrite of the GNU coreutils command-line utilities. `Windows · macOS · Linux`
 - [Arke](https://github.com/Koimsurai/Arke) - A file explorer for Windows built with Rust and GPUI. `Windows`
+- [uutils coreutils](https://github.com/uutils/coreutils) - Cross-platform Rust rewrite of the GNU coreutils command-line utilities. `Windows · macOS · Linux`
 - [eza](https://github.com/eza-community/eza) - A modern replacement for the ls command with colours, icons and git status integration. `Windows · macOS · Linux`
 - [RustyFiles](https://github.com/gelenmedya/rustyfiles) - File manager for Windows and macOS with tabs, dual panes, archives as folders and quick previews. `Windows · macOS`
 - [Ruffle](https://github.com/ruffle-rs/ruffle) - An Adobe Flash Player emulator with a desktop application and browser extension. `Windows · macOS · Linux`
@@ -473,7 +473,7 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [Noteriv](https://github.com/thejacedev/Noteriv) - A Markdown note-taking app with wiki-links, a graph view, plugins and Git sync. `Windows · macOS · Linux`
 - [Koru](https://github.com/koruworks/mono) - A local-first, open-source workspace for notes, docs and files on macOS and Windows. `Windows · macOS · Linux`
 - [Tingo 听过](https://github.com/tancheng33/tingo) - A local Chinese meeting recorder and transcription app with source-linked minutes. `Windows · macOS · Linux`
-- [Tisty](https://github.com/rgdevment/Tisty) - A local knowledge and task manager that shares long-term memory with AI coding agents. `Windows · macOS`
+- [Tisty](https://github.com/rgment-dev/Tisty) - A local knowledge and task manager that shares long-term memory with AI coding agents. `Windows · macOS`
 - [Backtickle](https://github.com/masud90/backtickle) - A private Markdown editor with side-by-side writing and reading on macOS, Windows, and Linux. `Windows · macOS · Linux`
 - [Rewrite](https://github.com/SamratDuttaOfficial/Rewrite) - An AI editor for rewriting and proofreading Word, LaTeX, and PDF documents. `Windows · macOS · Linux`
 - [Ashlr MD](https://github.com/ashlrai/ashlr-md) - An AI-native Markdown app for macOS, Windows, and Linux with free on-device AI. `Windows · macOS · Linux`
@@ -495,8 +495,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [bartib](https://github.com/nikolassv/bartib) - A command-line time tracker that logs activities to a plain text file and builds reports. `Windows · macOS · Linux`
 - [kwant](https://github.com/alexsergivan/kwant) - A self-hosted platform for coordinating AI agents as an autonomous virtual team. `Windows · macOS · Linux`
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) - A local-first workspace for coordinating AI agents and automating tasks across devices. `Windows · macOS`
-- [Furtherance](https://github.com/unobserved-io/Furtherance) - A private time tracking app. `Windows · macOS · Linux`
 - [Tambourine](https://github.com/kstonekuan/tambourine-voice) - Dictation that types your speech into any app, with AI formatting. `Windows · macOS`
+- [Furtherance](https://github.com/unobserved-io/Furtherance) - A private time tracking app. `Windows · macOS · Linux`
 - [Mirador](https://github.com/jchultarsky/mirador) - A terminal dashboard with clocks, calendar, weather, tasks and notes. `Windows · macOS · Linux`
 - [try-rs](https://github.com/tassiovirginio/try-rs) - A workspace manager for organizing temporary experiments. `Windows · Linux`
 - [rust_kanban](https://github.com/yashs662/rust_kanban) - A kanban board for the terminal. `Windows · macOS · Linux`
@@ -528,8 +528,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [VectorCraft](https://github.com/storytold/vectorcraft) - A vector illustration tool. `Windows · macOS · Linux`
 - [RapidRAW](https://github.com/CyberTimon/RapidRAW) - Non-destructive, GPU-accelerated RAW image editor. `Windows · macOS · Linux`
 - [EffectCraft](https://github.com/storytold/effectcraft) - A motion graphics and compositing tool. `Windows · macOS · Linux` _(Windows nightly builds)_
-- [CADCraft](https://github.com/storytold/cadcraft) - A computer-aided design and drafting application. `Windows · macOS · Linux` _(Windows nightly builds)_
 - [Snow Shot](https://github.com/mg-chao/snow-shot) - A screenshot and screen recording tool with annotation for Windows and macOS. `Windows · macOS · Linux`
+- [CADCraft](https://github.com/storytold/cadcraft) - A computer-aided design and drafting application. `Windows · macOS · Linux` _(Windows nightly builds)_
 - [VTracer](https://github.com/visioncortex/vtracer) - Converts raster images such as photos and pixel art into SVG vector graphics. `Windows · macOS · Linux`
 - [oxipng](https://github.com/oxipng/oxipng) - A multithreaded lossless PNG optimizer. `Windows · macOS · Linux`
 - [RAWmakase](https://github.com/pch/rawmakase) - A fast, non-destructive RAW photo developer with Lightroom-style controls. `Windows · macOS · Linux`
@@ -572,8 +572,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [NexQ](https://github.com/naxhq/NexQ) - A real-time meeting transcription and AI copilot with a personal knowledge base. `Windows · macOS · Linux`
 - [OpenSubs](https://github.com/open-subs/opensubs) - Generates, translates and burns in subtitles locally with Whisper. `Windows`
 - [Voltip](https://github.com/sunerpy/voltip) - Push-to-talk dictation for Windows, macOS, Linux and Android with on-device or cloud speech recognition and AI polish. `Windows · macOS · Linux`
-- [vidmerger](https://github.com/tgotwig/vidmerger) - Merges video and audio files from the command line. `Windows · macOS · Linux` _(Requires FFmpeg)_
 - [Frame Player](https://github.com/frameplayer/frame-player) - A video player for local files, links, and torrents, with casting and watch-together. `Windows · macOS`
+- [vidmerger](https://github.com/tgotwig/vidmerger) - Merges video and audio files from the command line. `Windows · macOS · Linux` _(Requires FFmpeg)_
 - [streamtop](https://github.com/Jorji49/streamtop) - A terminal monitor for live HLS, DASH and IPTV streams. `Windows · macOS · Linux`
 - [tubetui](https://github.com/polblancoo/tubetui) - Plays YouTube and local videos and music in the terminal. `Windows · macOS · Linux` _(Requires mpv)_
 - [Miniter](https://github.com/mlm-games/Miniter) - A simple non-linear video editor for trimming, joining and keyframes. `Windows · macOS · Linux`
@@ -595,8 +595,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [doukutsu-rs](https://github.com/doukutsu-rs/doukutsu-rs) - A faithful open-source remake of the Cave Story engine. `Windows · macOS · Linux` _(Requires Cave Story game data)_
 - [chess-tui](https://github.com/thomas-mauran/chess-tui) - Play chess in the terminal against Stockfish, friends or on Lichess. `Windows · macOS · Linux`
 - [Game Save Manager](https://github.com/mcthesw/game-save-manager) - Backs up and restores PC game saves. `Windows`
-- [tetro-tui](https://github.com/Strophox/tetro-tui) - A customizable tetromino-stacking game for the terminal. `Windows · macOS · Linux`
 - [Heronite](https://github.com/RafaelGoulartB/Heronite) - A game launcher that collects Steam, Epic, GOG and emulator games in one library. `Windows · Linux`
+- [tetro-tui](https://github.com/Strophox/tetro-tui) - A customizable tetromino-stacking game for the terminal. `Windows · macOS · Linux`
 - [Rusted Ruins](https://github.com/garkimasera/rusted-ruins) - An open-world roguelike with pixel art, wilderness and ruins to explore. `Windows · Linux`
 - [OpenGMK](https://github.com/OpenGMK/OpenGMK) - A rewrite of the GameMaker Classic engine runners, with extra tooling. `Windows`
 - [DirPlayer](https://github.com/igorlira/dirplayer-rs) - A Shockwave Player emulator for running old Director content. `Windows · macOS · Linux`
@@ -639,26 +639,26 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [ai-usagebar](https://github.com/akitaonrails/ai-usagebar) - A tray and status bar widget that shows usage and credits for Claude, GPT, GLM and OpenRouter plans. `Windows · macOS · Linux`
 - [PaperPilot](https://github.com/KrushnaVardhanReddy/PaperPilot) - A local AI copilot for reading and querying documents. `Windows · macOS · Linux`
 - [hcom](https://github.com/aannoo/hcom) - Lets AI coding agents in different terminals message, watch and start each other. `Windows · macOS · Linux`
-- [Octomind](https://github.com/Muvon/octomind) - An AI coding agent and runtime for the terminal, CI or a daemon, with any model and MCP. `Windows · macOS · Linux`
 - [Runner](https://github.com/yicheng47/runner) - A native terminal for orchestrating coding agents like Claude Code and Codex in parallel. `Windows · macOS · Linux`
+- [Octomind](https://github.com/Muvon/octomind) - An AI coding agent and runtime for the terminal, CI or a daemon, with any model and MCP. `Windows · macOS · Linux`
 - [pixtuoid](https://github.com/pixtuoid/pixtuoid) - A pixel-art office that shows your AI coding agents at work. `Windows · macOS · Linux`
 - [models](https://github.com/reyamira/models) - A TUI and CLI for browsing AI models, benchmarks, coding agents and provider status. `Windows · macOS · Linux`
 - [AI Canvas](https://github.com/Tenney95/AI-Canvas-tauri) - A node-based canvas for creating AI media and organizing project assets. `Windows · macOS`
 - [Wenlan](https://github.com/wenlan-app/wenlan) - An open-source, local-first, traceable AI knowledge base for coding agents. `Windows · macOS · Linux`
-- [Metis](https://github.com/Wholiver/metis) - An open-source AI coding agent tool. `Windows · macOS · Linux`
 - [llmserve](https://github.com/AlexsJones/llmserve) - A TUI for serving local LLMs with auto-detected backends. `Windows · macOS · Linux`
+- [Metis](https://github.com/Wholiver/metis) - An open-source AI coding agent tool. `Windows · macOS · Linux`
 - [mixdog](https://github.com/tribgames/mixdog) - A desktop coding agent where a lead model plans and cheaper models do the work. `Windows · macOS · Linux`
-- [devo](https://github.com/7df-lab/devo) - A lightweight, model-neutral coding agent in a single binary. `Windows · macOS · Linux`
 - [uteke](https://github.com/codecoradev/uteke) - An offline long-term memory engine for AI agents, served over MCP. `Windows · macOS · Linux`
+- [devo](https://github.com/7df-lab/devo) - A lightweight, model-neutral coding agent in a single binary. `Windows · macOS · Linux`
 - [AntiGravity Switch](https://github.com/anglee0323/agy-switch) - A desktop and CLI app for managing Antigravity accounts and quotas. `Windows · macOS · Linux`
 - [Kitter](https://github.com/what1f/kitter) - A lightweight AI skill management tool. `Windows · macOS · Linux`
+- [iphone-cli](https://github.com/HyunSeob/iphone-cli) - Lets AI agents read and operate apps on a real iPhone. `Windows · macOS` _(Requires an iPhone)_
 - [Pi GPUI](https://github.com/bytesbay/pi-gpui) - A native desktop GUI for the pi coding agent. `Windows · macOS · Linux`
 - [Rovai](https://github.com/murray17/rovai-ai) - A workspace for teams of coding agents with shared conversations and task delegation. `Windows · macOS · Linux`
 - [Terrain](https://github.com/sopaco/terrain) - Manages your engineering environment so a codebase is ready for AI agents. `Windows · macOS`
 - [llmtrim](https://github.com/fkiene/llmtrim) - A local proxy that compresses LLM API requests to cut token costs. `Windows · macOS · Linux`
 - [socai](https://github.com/socai-io/socai) - A research agent that searches and reads social platforms using your signed-in Chrome. `Windows · macOS`
 - [toolport](https://github.com/btsouth/toolport) - Checks the configs, secrets and token usage of every coding agent on your machine. `Windows · macOS · Linux`
-- [iphone-cli](https://github.com/HyunSeob/iphone-cli) - Lets AI agents read and operate apps on a real iPhone. `Windows · macOS` _(Requires an iPhone)_
 - [antiburn](https://github.com/antiburn/antiburn) - Checks AI coding agent sessions for common causes of token burn. `Windows · macOS · Linux`
 - [OpenAgentd](https://github.com/lthoangg/OpenAgentd) - A local coding agent desktop app that shows every tool call, diff and command. `Windows · macOS · Linux`
 - [Garden Desk](https://github.com/Private-Garden-Labs/garden-desk) - A free desktop agent for local files, with no account, telemetry, or cloud service. `Windows · macOS`
@@ -670,8 +670,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [DSH Studio](https://github.com/Moresyl/dsh-studio) - A cross-platform desktop application for working with DeepSeek. `Windows · macOS · Linux`
 - [Future OS](https://github.com/futuregene/future-os) - One AI agent across terminal, desktop, mobile and chat apps. `Windows · macOS · Linux`
 - [Cowork Forge](https://github.com/sopaco/cowork-forge) - Orchestrates AI agents through the full software development lifecycle. `Windows · macOS`
-- [runx](https://github.com/runxhq/runx) - A local runtime for agent skills with explicit permissions. `Windows · macOS · Linux`
 - [cliproxy-rs](https://github.com/vayungodara/cliproxy-rs) - A local proxy that lets Codex CLI and Claude Code use DeepSeek, GLM, Kimi and others. `Windows · macOS · Linux`
+- [runx](https://github.com/runxhq/runx) - A local runtime for agent skills with explicit permissions. `Windows · macOS · Linux`
 - [Martty](https://github.com/openma-ai/Martty) - A terminal client for DeepSeek Harness and other ACP-compatible agents. `Windows · macOS · Linux`
 - [Codealong](https://github.com/codealong/codealong) - A desktop app for running multiple coding agents in one window. `Windows · macOS · Linux`
 - [SynapsCLI](https://github.com/HaseebKhalid1507/SynapsCLI) - A terminal AI agent runtime with parallel subagents. `Windows · macOS · Linux`
@@ -682,8 +682,8 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [Unterm](https://github.com/zhitongblog/unterm) - A cross-platform cockpit for running and managing terminal AI agents. `Windows · macOS · Linux`
 - [Krill](https://github.com/craftowen/krill) - Run multiple AI coding agents side by side in isolated Git worktrees with persistent sessions. `Windows · macOS`
 - [AgentDeck](https://github.com/mantou132/AgentDeck) - A mobile and web ACP client to remotely control Claude Code, Codex, and similar coding agents. `Windows · macOS · Linux`
-- [Evir](https://github.com/z-Zihan/Evir) - A local-first desktop AI agent that works on local projects with visible steps and rollback. `Windows · macOS`
 - [DIYPets](https://github.com/smresponsibilities/diypets) - A desktop pet engine with custom SVG mascots and MCP integration for coding agents. `Windows · macOS · Linux`
+- [Evir](https://github.com/z-Zihan/Evir) - A local-first desktop AI agent that works on local projects with visible steps and rollback. `Windows · macOS`
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Developer-alpha encrypted, append-only agent memory with a Rust CLI and MCP server, using scoped, expiring grants. `Windows · macOS · Linux`
 - [SeshBuddy](https://github.com/huangy7/seshbuddy) - A desktop workbench and session explorer for AI coding agents. `Windows · macOS · Linux`
 - [PinkCode](https://github.com/3xian/PinkCode) - A desktop GUI for Grok Build that visualizes tasks, timelines, credits, and tokens. `Windows · macOS · Linux`
@@ -691,9 +691,9 @@ Star counts are refreshed weekly by a GitHub Action, which also flags archived o
 - [Agent Usage](https://github.com/hongshuo-wang/agent-usage-desktop) - A desktop app for local usage, cost, and session analytics across AI coding agents. `Windows · macOS · Linux`
 - [Agent Usage Monitor](https://github.com/valenticus/agent-usage-monitor) - A menu bar app for tracking Codex and Claude Code quotas and reset times. `Windows · macOS`
 - [Codex Quota Dot](https://github.com/Silvren/codex-quota-dot) - A lightweight floating widget for monitoring Codex CLI/Desktop quota, limits, and reset times. `Windows · macOS`
+- [Mimir](https://github.com/currentbits/mimir) - A free app for running your AI assistants via Telegram, Slack, Discord, Signal, or desktop. `Windows · macOS · Linux`
 - [JoeBro Desktop](https://github.com/joexk1/JoeBro-Legacy) - A local-first workspace for AI coding agents and local models on Windows and Linux, with shared memory and no account. `Windows · macOS · Linux`
 - [Margin](https://github.com/Abulkosim/margin) - Tracks Claude Code and Codex usage limits and reset times in the menu bar or system tray. `Windows · macOS`
-- [Mimir](https://github.com/currentbits/mimir) - A free app for running your AI assistants via Telegram, Slack, Discord, Signal, or desktop. `Windows · macOS · Linux`
 - [Claudebar](https://github.com/gautham-v/claudebar) - A cross-platform app for viewing your Claude usage limits. `Windows · macOS`
 - [Vagus](https://github.com/versot/Vagus) - A local-first workspace for managing AI coding agents, projects, conversations, and code changes. `Windows · macOS · Linux`
 - [AI Agent Launcher](https://github.com/XRSec/AI-Agent-Launcher) - A cross-platform desktop process manager for AI agents and local services. `Windows · macOS · Linux`
